@@ -11,3 +11,4 @@ A dummy public repository for practicing Git workflows (branching, pushing, pull
 - [ ] Galaxy Brain: 2 accepted answers in GitHub Discussions
 - [ ] Starstruck: 16 stars on a repository
 - [ ] Public Sponsor: sponsor an open-source developer/org
+    Co-authored-by: Albert101255 <abrahamalbert1012@gmail.com>

@@ -14,4 +14,5 @@ Added a co-authored commit for the Pair Extraordinaire achievement.
 Merged a pull request after requesting a collaborator review without waiting for approval.
 
 ## Pair Extraordinaire (Collaborator Verified)
+Co-authored from second accoun
 Co-authored commit on a pull request after collaborator invitation was accepted.

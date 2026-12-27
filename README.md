@@ -12,3 +12,5 @@ A dummy public repository for practicing Git workflows (branching, pushing, pull
 - [ ] Starstruck: 16 stars on a repository
 - [ ] Public Sponsor: sponsor an open-source developer/org
     Co-authored-by: Albert101255 <abrahamalbert1012@gmail.com>
+
+Co-authored with `pokerockersblessy-tech`.
